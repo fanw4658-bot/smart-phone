@@ -1,0 +1,10 @@
+{
+  "name": "MUMU 智能互动双端娃衣",
+  "description": "结合环境与体感双温反馈、高频触觉生理算法以及大语言模型，构建支持多节点色彩、共振体感、温度映射的MUMU潮玩衣服可视化交互系统。",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
